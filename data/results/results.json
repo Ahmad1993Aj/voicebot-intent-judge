@@ -1,0 +1,1321 @@
+{
+ "summary": {
+  "generated_at": "2026-12-21T01:50:05+00:00",
+  "judge": "openai/gpt-oss-120b",
+  "is_mock": false,
+  "total_calls": 60,
+  "judge_errors": 0,
+  "mismatches": 5,
+  "mismatch_rate": 0.0833,
+  "labelled_calls": 60,
+  "bot_accuracy": 0.9167,
+  "judge_accuracy": 1.0,
+  "pii_masked_calls": 3,
+  "mismatches_by_bot_intent": {
+   "cancel_contract": 1,
+   "update_bank_details": 1,
+   "claim_status": 1,
+   "lawyer_request": 1,
+   "report_claim": 1
+  },
+  "top_confusions": [
+   {
+    "bot": "cancel_contract",
+    "judge": "change_contract",
+    "count": 1
+   },
+   {
+    "bot": "update_bank_details",
+    "judge": "premium_question",
+    "count": 1
+   },
+   {
+    "bot": "claim_status",
+    "judge": "request_documents",
+    "count": 1
+   },
+   {
+    "bot": "lawyer_request",
+    "judge": "report_claim",
+    "count": 1
+   },
+   {
+    "bot": "report_claim",
+    "judge": "coverage_check",
+    "count": 1
+   }
+  ]
+ },
+ "rows": [
+  {
+   "session_id": "session-196846ae-0cbd-56dc-8dc5-c3544ade1a8b",
+   "timestamp": "2026-11-02T08:28:13.000Z",
+   "turns_raw": [
+    "has anyone looked at my file yet nobody called me back"
+   ],
+   "turns_clean": [
+    "Has anyone looked at my file yet nobody called me back?"
+   ],
+   "clean_text": "Has anyone looked at my file yet nobody called me back?",
+   "pii_masked": [],
+   "bot_intent": "claim_status",
+   "bot_score": 0.81,
+   "judge_intent": "claim_status",
+   "judge_confidence": 0.92,
+   "judge_reasoning": "The caller asks about progress on their existing file and lack of contact.",
+   "expected_intent": "claim_status",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-d07efd17-733d-52f4-b284-a9b45c838564",
+   "timestamp": "2026-11-02T09:58:10.000Z",
+   "turns_raw": [
+    "I need a lawyer for a traffic ticket can you recommend one"
+   ],
+   "turns_clean": [
+    "I need a lawyer for a traffic ticket can you recommend one."
+   ],
+   "clean_text": "I need a lawyer for a traffic ticket can you recommend one.",
+   "pii_masked": [],
+   "bot_intent": "lawyer_request",
+   "bot_score": 0.9,
+   "judge_intent": "lawyer_request",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks for a lawyer recommendation for a traffic ticket.",
+   "expected_intent": "lawyer_request",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-a15f9d57-fe1b-579c-a5a8-aa5ee3a6e328",
+   "timestamp": "2026-11-02T11:31:08.000Z",
+   "turns_raw": [
+    "I want to know what's happening with my case I sent the documents two weeks ago"
+   ],
+   "turns_clean": [
+    "I want to know what's happening with my case I sent the documents two weeks ago."
+   ],
+   "clean_text": "I want to know what's happening with my case I sent the documents two weeks ago.",
+   "pii_masked": [],
+   "bot_intent": "claim_status",
+   "bot_score": 0.9,
+   "judge_intent": "claim_status",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks for the progress of an existing case after sending documents.",
+   "expected_intent": "claim_status",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-12a73256-5495-5d12-9ed6-9a2c3ff834c1",
+   "timestamp": "2026-11-02T13:08:07.000Z",
+   "turns_raw": [
+    "I need a copy of my insurance policy documents"
+   ],
+   "turns_clean": [
+    "I need a copy of my insurance policy documents."
+   ],
+   "clean_text": "I need a copy of my insurance policy documents.",
+   "pii_masked": [],
+   "bot_intent": "request_documents",
+   "bot_score": 0.92,
+   "judge_intent": "request_documents",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks for a copy of policy documents.",
+   "expected_intent": "request_documents",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-6928d941-631f-5c08-8992-182634574c50",
+   "timestamp": "2026-11-02T14:56:10.000Z",
+   "turns_raw": [
+    "what's my deductible if I file a case"
+   ],
+   "turns_clean": [
+    "What's my deductible if I file a case?"
+   ],
+   "clean_text": "What's my deductible if I file a case?",
+   "pii_masked": [],
+   "bot_intent": "deductible_question",
+   "bot_score": 0.9,
+   "judge_intent": "deductible_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks about the deductible amount for filing a case.",
+   "expected_intent": "deductible_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-e6cc8cb3-5ad5-5239-973d-756190043a96",
+   "timestamp": "2026-11-02T16:31:13.000Z",
+   "turns_raw": [
+    "um what part of the lawyer's fees do I have to carry myself"
+   ],
+   "turns_clean": [
+    "What part of the lawyer's fees do I have to carry myself?"
+   ],
+   "clean_text": "What part of the lawyer's fees do I have to carry myself?",
+   "pii_masked": [],
+   "bot_intent": "deductible_question",
+   "bot_score": 0.82,
+   "judge_intent": "deductible_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks which portion of lawyer fees they must pay themselves.",
+   "expected_intent": "deductible_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-d397e7e4-c007-5c13-a60f-f0bcb977b9c4",
+   "timestamp": "2026-11-03T08:20:13.000Z",
+   "turns_raw": [
+    "I opened a new bank account and want to change the direct debit to it"
+   ],
+   "turns_clean": [
+    "I opened a new bank account and want to change the direct debit to it."
+   ],
+   "clean_text": "I opened a new bank account and want to change the direct debit to it.",
+   "pii_masked": [],
+   "bot_intent": "update_bank_details",
+   "bot_score": 0.93,
+   "judge_intent": "update_bank_details",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to change the direct debit to a new bank account, which is a bank detail update.",
+   "expected_intent": "update_bank_details",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-a7e36a4d-1f9e-5aa7-b76a-d1eca89a400f",
+   "timestamp": "2026-11-03T09:56:07.000Z",
+   "turns_raw": [
+    "please terminate my policy I found a cheaper provider"
+   ],
+   "turns_clean": [
+    "Please terminate my policy I found a cheaper provider."
+   ],
+   "clean_text": "Please terminate my policy I found a cheaper provider.",
+   "pii_masked": [],
+   "bot_intent": "cancel_contract",
+   "bot_score": 0.9,
+   "judge_intent": "cancel_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly wants to terminate the whole policy.",
+   "expected_intent": "cancel_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-0975cb4d-c2ab-52bb-9461-020e5c601670",
+   "timestamp": "2026-11-03T11:27:14.000Z",
+   "turns_raw": [
+    "hi um I want to report a new case my landlord is refusing to give back my deposit and I need legal help"
+   ],
+   "turns_clean": [
+    "Hi I want to report a new case my landlord is refusing to give back my deposit and I need legal help."
+   ],
+   "clean_text": "Hi I want to report a new case my landlord is refusing to give back my deposit and I need legal help.",
+   "pii_masked": [],
+   "bot_intent": "report_claim",
+   "bot_score": 0.91,
+   "judge_intent": "report_claim",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to open a new legal case regarding deposit dispute.",
+   "expected_intent": "report_claim",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-31f27637-d505-5430-9595-469751ea37d1",
+   "timestamp": "2026-11-03T13:14:08.000Z",
+   "turns_raw": [
+    "I want to withdraw from the contract I signed last week I changed my mind"
+   ],
+   "turns_clean": [
+    "I want to withdraw from the contract I signed last week I changed my mind."
+   ],
+   "clean_text": "I want to withdraw from the contract I signed last week I changed my mind.",
+   "pii_masked": [],
+   "bot_intent": "cancel_contract",
+   "bot_score": 0.8,
+   "judge_intent": "cancel_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly wants to withdraw from the whole contract they signed.",
+   "expected_intent": "cancel_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-310aee7f-229e-5a26-b16a-131e26684f1a",
+   "timestamp": "2026-11-03T14:48:08.000Z",
+   "turns_raw": [
+    "I don't want to cancel everything I just want to drop the traffic module because it's too expensive"
+   ],
+   "turns_clean": [
+    "I don't want to cancel everything I just want to drop the traffic module because it's too expensive."
+   ],
+   "clean_text": "I don't want to cancel everything I just want to drop the traffic module because it's too expensive.",
+   "pii_masked": [],
+   "bot_intent": "cancel_contract",
+   "bot_score": 0.81,
+   "judge_intent": "change_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to drop a single module while keeping the rest, which is a contract change.",
+   "expected_intent": "change_contract",
+   "is_mismatch": true,
+   "bot_correct": false,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-36e57d7b-a5dd-5141-9797-049e3b6e09d7",
+   "timestamp": "2026-11-03T16:30:12.000Z",
+   "turns_raw": [
+    "um what is the status of my claim number C-204471"
+   ],
+   "turns_clean": [
+    "What is the status of my claim number <CLAIM_NO>?"
+   ],
+   "clean_text": "What is the status of my claim number <CLAIM_NO>?",
+   "pii_masked": [
+    "CLAIM_NO"
+   ],
+   "bot_intent": "claim_status",
+   "bot_score": 0.92,
+   "judge_intent": "claim_status",
+   "judge_confidence": 0.98,
+   "judge_reasoning": "The caller asks for the status of an existing claim.",
+   "expected_intent": "claim_status",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-96b022c0-7001-5066-9e22-309f8cd5ba38",
+   "timestamp": "2026-11-04T08:11:07.000Z",
+   "turns_raw": [
+    "I'm thinking about suing my old employer am I insured for that I don't want to start and then hear you won't pay"
+   ],
+   "turns_clean": [
+    "I'm thinking about suing my old employer am I insured for that I don't want to start and then hear you won't pay."
+   ],
+   "clean_text": "I'm thinking about suing my old employer am I insured for that I don't want to start and then hear you won't pay.",
+   "pii_masked": [],
+   "bot_intent": "coverage_check",
+   "bot_score": 0.8,
+   "judge_intent": "coverage_check",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks whether such a case would be covered before starting it.",
+   "expected_intent": "coverage_check",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-62b26a4a-73b3-5f93-abc0-f2dc18513ac6",
+   "timestamp": "2026-11-04T10:04:11.000Z",
+   "turns_raw": [
+    "uh could you correct my date of birth it's printed wrong on the letter"
+   ],
+   "turns_clean": [
+    "Could you correct my date of birth it's printed wrong on the letter?"
+   ],
+   "clean_text": "Could you correct my date of birth it's printed wrong on the letter?",
+   "pii_masked": [],
+   "bot_intent": "update_personal_data",
+   "bot_score": 0.8,
+   "judge_intent": "update_personal_data",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller requests correction of personal data (date of birth).",
+   "expected_intent": "update_personal_data",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-6031d4a4-ec4f-5acd-a3ac-936b7456708f",
+   "timestamp": "2026-11-04T11:34:11.000Z",
+   "turns_raw": [
+    "can I talk to someone it's complicated and I don't want to explain it to a machine"
+   ],
+   "turns_clean": [
+    "Can I talk to someone it's complicated and I don't want to explain it to a machine?"
+   ],
+   "clean_text": "Can I talk to someone it's complicated and I don't want to explain it to a machine?",
+   "pii_masked": [],
+   "bot_intent": "complaint_or_agent",
+   "bot_score": 0.9,
+   "judge_intent": "complaint_or_agent",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly requests to speak with a person instead of the automated system.",
+   "expected_intent": "complaint_or_agent",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-e83da173-2f78-5d34-854f-9b051c6259f5",
+   "timestamp": "2026-11-04T13:20:13.000Z",
+   "turns_raw": [
+    "do I have to pay anything myself when you cover a case"
+   ],
+   "turns_clean": [
+    "Do I have to pay anything myself when you cover a case?"
+   ],
+   "clean_text": "Do I have to pay anything myself when you cover a case?",
+   "pii_masked": [],
+   "bot_intent": "deductible_question",
+   "bot_score": 0.84,
+   "judge_intent": "deductible_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks if they must pay a self‑participation when a case is covered.",
+   "expected_intent": "deductible_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-1ee2a415-f72b-5c51-8de7-8d9c93361398",
+   "timestamp": "2026-11-04T14:56:13.000Z",
+   "turns_raw": [
+    "can I switch to the comfort tariff starting next month"
+   ],
+   "turns_clean": [
+    "Can I switch to the comfort tariff starting next month?"
+   ],
+   "clean_text": "Can I switch to the comfort tariff starting next month?",
+   "pii_masked": [],
+   "bot_intent": "change_contract",
+   "bot_score": 0.88,
+   "judge_intent": "change_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller wants to change the tariff, which is a contract modification.",
+   "expected_intent": "change_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-4b1cbf01-8856-5c6f-ad35-2a4eb85048fa",
+   "timestamp": "2026-11-04T16:17:07.000Z",
+   "turns_raw": [
+    "my bank took the money twice this month for the same direct debit can you explain why my premium was collected two times"
+   ],
+   "turns_clean": [
+    "My bank took the money twice this month for the same direct debit can you explain why my premium was collected two times."
+   ],
+   "clean_text": "My bank took the money twice this month for the same direct debit can you explain why my premium was collected two times.",
+   "pii_masked": [],
+   "bot_intent": "update_bank_details",
+   "bot_score": 0.77,
+   "judge_intent": "premium_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks why the premium was collected twice, a question about payment of premium.",
+   "expected_intent": "premium_question",
+   "is_mismatch": true,
+   "bot_correct": false,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-89d46f6b-9f06-5d09-8705-446a21fd0090",
+   "timestamp": "2026-11-05T08:18:13.000Z",
+   "turns_raw": [
+    "I got married and I'd like to include my husband in the contract"
+   ],
+   "turns_clean": [
+    "I got married and I'd like to include my husband in the contract."
+   ],
+   "clean_text": "I got married and I'd like to include my husband in the contract.",
+   "pii_masked": [],
+   "bot_intent": "change_contract",
+   "bot_score": 0.84,
+   "judge_intent": "change_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Adding a spouse to the policy changes coverage, not a cancellation.",
+   "expected_intent": "change_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-b688efd1-051e-5ee9-8899-04e1fd33dabe",
+   "timestamp": "2026-11-05T09:49:06.000Z",
+   "turns_raw": [
+    "do you have a lawyer who specializes in tenancy law in Dortmund"
+   ],
+   "turns_clean": [
+    "Do you have a lawyer who specializes in tenancy law in Dortmund?"
+   ],
+   "clean_text": "Do you have a lawyer who specializes in tenancy law in Dortmund?",
+   "pii_masked": [],
+   "bot_intent": "lawyer_request",
+   "bot_score": 0.86,
+   "judge_intent": "lawyer_request",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks for a lawyer specialized in tenancy law.",
+   "expected_intent": "lawyer_request",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-59f8ff88-1f21-5370-8655-e4f98fe372dc",
+   "timestamp": "2026-11-05T11:33:13.000Z",
+   "turns_raw": [
+    "I'd like to end my contract with you I'm moving abroad next month"
+   ],
+   "turns_clean": [
+    "I'd like to end my contract with you I'm moving abroad next month."
+   ],
+   "clean_text": "I'd like to end my contract with you I'm moving abroad next month.",
+   "pii_masked": [],
+   "bot_intent": "cancel_contract",
+   "bot_score": 0.79,
+   "judge_intent": "cancel_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly wants to terminate the whole insurance contract due to moving abroad.",
+   "expected_intent": "cancel_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-fc7dfba1-2347-5254-bc89-9835bac07e50",
+   "timestamp": "2026-11-05T13:10:12.000Z",
+   "turns_raw": [
+    "please change my I-BAN the old account is closed"
+   ],
+   "turns_clean": [
+    "Please change my I-BAN the old account is closed."
+   ],
+   "clean_text": "Please change my I-BAN the old account is closed.",
+   "pii_masked": [],
+   "bot_intent": "update_bank_details",
+   "bot_score": 0.89,
+   "judge_intent": "update_bank_details",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly requests to change the IBAN due to a closed account.",
+   "expected_intent": "update_bank_details",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-a9406788-7fa5-5835-98bf-1a1cf1304471",
+   "timestamp": "2026-11-05T14:49:06.000Z",
+   "turns_raw": [
+    "my last name changed after the wedding please correct it in your system"
+   ],
+   "turns_clean": [
+    "My last name changed after the wedding please correct it in your system."
+   ],
+   "clean_text": "My last name changed after the wedding please correct it in your system.",
+   "pii_masked": [],
+   "bot_intent": "update_personal_data",
+   "bot_score": 0.85,
+   "judge_intent": "update_personal_data",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to correct their last name, a personal data change.",
+   "expected_intent": "update_personal_data",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-e2f7bd86-8969-5e6b-9837-0c72058c226b",
+   "timestamp": "2026-11-05T16:29:11.000Z",
+   "turns_raw": [
+    "I lost my contract papers please send them again"
+   ],
+   "turns_clean": [
+    "I lost my contract papers please send them again."
+   ],
+   "clean_text": "I lost my contract papers please send them again.",
+   "pii_masked": [],
+   "bot_intent": "request_documents",
+   "bot_score": 0.9,
+   "judge_intent": "request_documents",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks to resend contract papers, a document request.",
+   "expected_intent": "request_documents",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-bc86b6b3-9109-5460-a0e6-a37f91efcead",
+   "timestamp": "2026-11-06T08:15:07.000Z",
+   "turns_raw": [
+    "can I choose my own lawyer or do I have to take one from your list"
+   ],
+   "turns_clean": [
+    "Can I choose my own lawyer or do I have to take one from your list?"
+   ],
+   "clean_text": "Can I choose my own lawyer or do I have to take one from your list?",
+   "pii_masked": [],
+   "bot_intent": "lawyer_request",
+   "bot_score": 0.88,
+   "judge_intent": "lawyer_request",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks about choosing a lawyer versus using the insurer's list.",
+   "expected_intent": "lawyer_request",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-70b1f090-976f-518f-9eec-a7c1d07637ed",
+   "timestamp": "2026-11-06T10:02:06.000Z",
+   "turns_raw": [
+    "I'm very unhappy with how my case was handled and I want to talk to a supervisor"
+   ],
+   "turns_clean": [
+    "I'm very unhappy with how my case was handled and I want to talk to a supervisor."
+   ],
+   "clean_text": "I'm very unhappy with how my case was handled and I want to talk to a supervisor.",
+   "pii_masked": [],
+   "bot_intent": "complaint_or_agent",
+   "bot_score": 0.88,
+   "judge_intent": "complaint_or_agent",
+   "judge_confidence": 0.97,
+   "judge_reasoning": "The caller expresses dissatisfaction and requests to speak to a supervisor.",
+   "expected_intent": "complaint_or_agent",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-4cd7ab4e-a269-5964-bd35-0a1326a15d91",
+   "timestamp": "2026-11-06T11:30:10.000Z",
+   "turns_raw": [
+    "this is unacceptable I've been waiting three weeks for a call back I want to make a complaint"
+   ],
+   "turns_clean": [
+    "This is unacceptable I've been waiting three weeks for a call back I want to make a complaint."
+   ],
+   "clean_text": "This is unacceptable I've been waiting three weeks for a call back I want to make a complaint.",
+   "pii_masked": [],
+   "bot_intent": "complaint_or_agent",
+   "bot_score": 0.9,
+   "judge_intent": "complaint_or_agent",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller expresses dissatisfaction and wants to make a complaint, seeking escalation.",
+   "expected_intent": "complaint_or_agent",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-71e3bb85-9e99-5018-b75b-f69ee90c8006",
+   "timestamp": "2026-11-06T13:05:09.000Z",
+   "turns_raw": [
+    "um I'm looking for an attorney who handles employment disputes can you give me names"
+   ],
+   "turns_clean": [
+    "I'm looking for an attorney who handles employment disputes can you give me names."
+   ],
+   "clean_text": "I'm looking for an attorney who handles employment disputes can you give me names.",
+   "pii_masked": [],
+   "bot_intent": "lawyer_request",
+   "bot_score": 0.85,
+   "judge_intent": "lawyer_request",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks for attorney recommendations for employment disputes.",
+   "expected_intent": "lawyer_request",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-3a1aa038-c59e-5651-8db4-e7cd22ccb7a2",
+   "timestamp": "2026-11-06T14:50:12.000Z",
+   "turns_raw": [
+    "um how do I quit the contract and what's the notice period"
+   ],
+   "turns_clean": [
+    "How do I quit the contract and what's the notice period?"
+   ],
+   "clean_text": "How do I quit the contract and what's the notice period?",
+   "pii_masked": [],
+   "bot_intent": "cancel_contract",
+   "bot_score": 0.86,
+   "judge_intent": "cancel_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks how to quit the contract and about notice period, which is a termination request.",
+   "expected_intent": "cancel_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-499167e3-dd5a-5df8-9363-a5e259a7a21c",
+   "timestamp": "2026-11-06T16:30:07.000Z",
+   "turns_raw": [
+    "uh I would like to open a claim my employer fired me last week and I want to challenge it"
+   ],
+   "turns_clean": [
+    "I would like to open a claim my employer fired me last week and I want to challenge it."
+   ],
+   "clean_text": "I would like to open a claim my employer fired me last week and I want to challenge it.",
+   "pii_masked": [],
+   "bot_intent": "report_claim",
+   "bot_score": 0.88,
+   "judge_intent": "report_claim",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to open a new legal case to challenge termination.",
+   "expected_intent": "report_claim",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-bd48794d-1a81-5ac8-b9c1-fe4da716cd0c",
+   "timestamp": "2026-11-07T08:15:13.000Z",
+   "turns_raw": [
+    "um how much do I pay per month in total I lost the invoice"
+   ],
+   "turns_clean": [
+    "How much do I pay per month in total I lost the invoice?"
+   ],
+   "clean_text": "How much do I pay per month in total I lost the invoice?",
+   "pii_masked": [],
+   "bot_intent": "premium_question",
+   "bot_score": 0.83,
+   "judge_intent": "premium_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks about the total monthly payment after losing the invoice.",
+   "expected_intent": "premium_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-508e2380-ecb1-54e8-93dd-2a20fad9f279",
+   "timestamp": "2026-11-07T09:59:14.000Z",
+   "turns_raw": [
+    "I want to change the account you take my payments from"
+   ],
+   "turns_clean": [
+    "I want to change the account you take my payments from."
+   ],
+   "clean_text": "I want to change the account you take my payments from.",
+   "pii_masked": [],
+   "bot_intent": "update_bank_details",
+   "bot_score": 0.84,
+   "judge_intent": "update_bank_details",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to change the account used for payments, i.e., bank details.",
+   "expected_intent": "update_bank_details",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-dd602e20-390a-5074-95e4-ea1f91ed3f00",
+   "timestamp": "2026-11-07T11:32:08.000Z",
+   "turns_raw": [
+    "put me through to an agent"
+   ],
+   "turns_clean": [
+    "Put me through to an agent."
+   ],
+   "clean_text": "Put me through to an agent.",
+   "pii_masked": [],
+   "bot_intent": "complaint_or_agent",
+   "bot_score": 0.93,
+   "judge_intent": "complaint_or_agent",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly requests to be connected to an agent.",
+   "expected_intent": "complaint_or_agent",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-f8dd9ddf-4c00-5351-b6f4-f6eff3b4318c",
+   "timestamp": "2026-11-07T13:14:14.000Z",
+   "turns_raw": [
+    "I got a payment reminder but I already paid last week"
+   ],
+   "turns_clean": [
+    "I got a payment reminder but I already paid last week."
+   ],
+   "clean_text": "I got a payment reminder but I already paid last week.",
+   "pii_masked": [],
+   "bot_intent": "premium_question",
+   "bot_score": 0.87,
+   "judge_intent": "premium_question",
+   "judge_confidence": 0.94,
+   "judge_reasoning": "The caller questions a payment reminder and mentions having paid, which relates to premium/payment issues.",
+   "expected_intent": "premium_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-cb94d8d8-3856-57c6-9a90-d3001b8ce5a2",
+   "timestamp": "2026-11-07T14:46:12.000Z",
+   "turns_raw": [
+    "my claim was filed in March and I still haven't heard anything what's the progress"
+   ],
+   "turns_clean": [
+    "My claim was filed in March and I still haven't heard anything what's the progress."
+   ],
+   "clean_text": "My claim was filed in March and I still haven't heard anything what's the progress.",
+   "pii_masked": [],
+   "bot_intent": "claim_status",
+   "bot_score": 0.89,
+   "judge_intent": "claim_status",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks about progress of an existing claim filed earlier.",
+   "expected_intent": "claim_status",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-d5c5c836-523a-5add-89a8-a0f0b6a255e5",
+   "timestamp": "2026-11-07T16:26:12.000Z",
+   "turns_raw": [
+    "does my contract include criminal law protection or only civil cases"
+   ],
+   "turns_clean": [
+    "Does my contract include criminal law protection or only civil cases?"
+   ],
+   "clean_text": "Does my contract include criminal law protection or only civil cases?",
+   "pii_masked": [],
+   "bot_intent": "coverage_check",
+   "bot_score": 0.87,
+   "judge_intent": "coverage_check",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks which legal areas are covered by the contract.",
+   "expected_intent": "coverage_check",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-728d6fe5-69db-50ea-be5e-75fdcd093508",
+   "timestamp": "2026-11-08T08:17:08.000Z",
+   "turns_raw": [
+    "I need a lawyer urgently my hearing is on monday"
+   ],
+   "turns_clean": [
+    "I need a lawyer urgently my hearing is on monday."
+   ],
+   "clean_text": "I need a lawyer urgently my hearing is on monday.",
+   "pii_masked": [],
+   "bot_intent": "lawyer_request",
+   "bot_score": 0.8,
+   "judge_intent": "lawyer_request",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks for urgent lawyer assistance for upcoming hearing.",
+   "expected_intent": "lawyer_request",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-307f9e3a-726c-5a56-b037-ee340967cfa9",
+   "timestamp": "2026-11-08T09:49:08.000Z",
+   "turns_raw": [
+    "I need a proof of insurance for my tax return a yearly statement"
+   ],
+   "turns_clean": [
+    "I need a proof of insurance for my tax return a yearly statement."
+   ],
+   "clean_text": "I need a proof of insurance for my tax return a yearly statement.",
+   "pii_masked": [],
+   "bot_intent": "request_documents",
+   "bot_score": 0.82,
+   "judge_intent": "request_documents",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks for proof of insurance / yearly statement document.",
+   "expected_intent": "request_documents",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-33d420a7-baab-5599-a63a-b0f3193923ee",
+   "timestamp": "2026-11-08T11:28:09.000Z",
+   "turns_raw": [
+    "why did my premium go up this year"
+   ],
+   "turns_clean": [
+    "Why did my premium go up this year?"
+   ],
+   "clean_text": "Why did my premium go up this year?",
+   "pii_masked": [],
+   "bot_intent": "premium_question",
+   "bot_score": 0.91,
+   "judge_intent": "premium_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks why the premium increased, a question about premium amount.",
+   "expected_intent": "premium_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-a5cc5f9e-11f9-5d91-a9c9-370858b9fda5",
+   "timestamp": "2026-11-08T13:08:06.000Z",
+   "turns_raw": [
+    "could you send me the written coverage confirmation for my case the court needs the paper by friday"
+   ],
+   "turns_clean": [
+    "Could you send me the written coverage confirmation for my case the court needs the paper by friday?"
+   ],
+   "clean_text": "Could you send me the written coverage confirmation for my case the court needs the paper by friday?",
+   "pii_masked": [],
+   "bot_intent": "claim_status",
+   "bot_score": 0.72,
+   "judge_intent": "request_documents",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks for a written coverage confirmation document to be sent.",
+   "expected_intent": "request_documents",
+   "is_mismatch": true,
+   "bot_correct": false,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-8d1b419a-f102-557e-bc35-d45bb1e53aa4",
+   "timestamp": "2026-11-08T14:53:08.000Z",
+   "turns_raw": [
+    "I want to cancel my legal protection insurance at the end of the year"
+   ],
+   "turns_clean": [
+    "I want to cancel my legal protection insurance at the end of the year."
+   ],
+   "clean_text": "I want to cancel my legal protection insurance at the end of the year.",
+   "pii_masked": [],
+   "bot_intent": "cancel_contract",
+   "bot_score": 0.93,
+   "judge_intent": "cancel_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller wants to terminate the entire legal protection insurance contract.",
+   "expected_intent": "cancel_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-041d71db-ef99-58da-9cea-ba254e54ad31",
+   "timestamp": "2026-11-08T16:23:10.000Z",
+   "turns_raw": [
+    "does the excess apply per case or per year"
+   ],
+   "turns_clean": [
+    "Does the excess apply per case or per year?"
+   ],
+   "clean_text": "Does the excess apply per case or per year?",
+   "pii_masked": [],
+   "bot_intent": "deductible_question",
+   "bot_score": 0.88,
+   "judge_intent": "deductible_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks how the excess applies, which is about the deductible.",
+   "expected_intent": "deductible_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-5ced6389-f318-5b8e-96fb-feec53fca634",
+   "timestamp": "2026-11-09T08:10:08.000Z",
+   "turns_raw": [
+    "my phone number has changed please update it to 0176 555 0142"
+   ],
+   "turns_clean": [
+    "My phone number has changed please update it to <PHONE>."
+   ],
+   "clean_text": "My phone number has changed please update it to <PHONE>.",
+   "pii_masked": [
+    "PHONE"
+   ],
+   "bot_intent": "update_personal_data",
+   "bot_score": 0.9,
+   "judge_intent": "update_personal_data",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller requests to change their phone number, a personal data update.",
+   "expected_intent": "update_personal_data",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-216c55db-06a0-5297-b916-cb56a69b4ea2",
+   "timestamp": "2026-11-09T10:00:14.000Z",
+   "turns_raw": [
+    "I need to update my email address I get no mails from you anymore"
+   ],
+   "turns_clean": [
+    "I need to update my email address I get no mails from you anymore."
+   ],
+   "clean_text": "I need to update my email address I get no mails from you anymore.",
+   "pii_masked": [],
+   "bot_intent": "update_personal_data",
+   "bot_score": 0.87,
+   "judge_intent": "update_personal_data",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to change their email address, which is personal data.",
+   "expected_intent": "update_personal_data",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-43310df7-ea37-53ac-974f-2cbb031debe3",
+   "timestamp": "2026-11-09T11:35:11.000Z",
+   "turns_raw": [
+    "before I do anything is a tenancy dispute covered under my policy"
+   ],
+   "turns_clean": [
+    "Before I do anything is a tenancy dispute covered under my policy."
+   ],
+   "clean_text": "Before I do anything is a tenancy dispute covered under my policy.",
+   "pii_masked": [],
+   "bot_intent": "coverage_check",
+   "bot_score": 0.9,
+   "judge_intent": "coverage_check",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks whether a tenancy dispute is covered before taking action.",
+   "expected_intent": "coverage_check",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-0a9d0e5a-e596-56a1-8be9-8b669970c285",
+   "timestamp": "2026-11-09T13:05:14.000Z",
+   "turns_raw": [
+    "I need to report something",
+    "yes a dispute with a contractor who never finished my bathroom [inaudible] I want to file it with you"
+   ],
+   "turns_clean": [
+    "I need to report something.",
+    "Yes a dispute with a contractor who never finished my bathroom I want to file it with you."
+   ],
+   "clean_text": "I need to report something. Yes a dispute with a contractor who never finished my bathroom I want to file it with you.",
+   "pii_masked": [],
+   "bot_intent": "report_claim",
+   "bot_score": 0.86,
+   "judge_intent": "report_claim",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller explicitly wants to file a dispute as a new case with the insurer.",
+   "expected_intent": "report_claim",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-276e28cb-9fa0-509a-8988-1f356cbb07e0",
+   "timestamp": "2026-11-09T14:52:14.000Z",
+   "turns_raw": [
+    "I'm calling about my case",
+    "yes the one about the rental dispute has the lawyer been approved yet and where are we"
+   ],
+   "turns_clean": [
+    "I'm calling about my case.",
+    "Yes the one about the rental dispute has the lawyer been approved yet and where are we."
+   ],
+   "clean_text": "I'm calling about my case. Yes the one about the rental dispute has the lawyer been approved yet and where are we.",
+   "pii_masked": [],
+   "bot_intent": "claim_status",
+   "bot_score": 0.84,
+   "judge_intent": "claim_status",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks about the progress and lawyer approval for an existing rental dispute case.",
+   "expected_intent": "claim_status",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-446c30bc-6b7a-54d6-8136-f8cb7c6701f7",
+   "timestamp": "2026-11-09T16:27:12.000Z",
+   "turns_raw": [
+    "my bank account is being closed so I need to give you a new one for the payments"
+   ],
+   "turns_clean": [
+    "My bank account is being closed so I need to give you a new one for the payments."
+   ],
+   "clean_text": "My bank account is being closed so I need to give you a new one for the payments.",
+   "pii_masked": [],
+   "bot_intent": "update_bank_details",
+   "bot_score": 0.86,
+   "judge_intent": "update_bank_details",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller states their bank account is closed and wants to provide a new one for payments.",
+   "expected_intent": "update_bank_details",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-788934fc-a8ee-5976-9a82-62df7b3d4621",
+   "timestamp": "2026-11-10T08:22:07.000Z",
+   "turns_raw": [
+    "I want to speak to a real person please"
+   ],
+   "turns_clean": [
+    "I want to speak to a real person please."
+   ],
+   "clean_text": "I want to speak to a real person please.",
+   "pii_masked": [],
+   "bot_intent": "complaint_or_agent",
+   "bot_score": 0.95,
+   "judge_intent": "complaint_or_agent",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller explicitly requests to speak with a human representative.",
+   "expected_intent": "complaint_or_agent",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-540890be-12fe-53ad-a947-fc5034094c4e",
+   "timestamp": "2026-11-10T10:02:12.000Z",
+   "turns_raw": [
+    "can I switch to yearly payment to get a discount"
+   ],
+   "turns_clean": [
+    "Can I switch to yearly payment to get a discount?"
+   ],
+   "clean_text": "Can I switch to yearly payment to get a discount?",
+   "pii_masked": [],
+   "bot_intent": "premium_question",
+   "bot_score": 0.8,
+   "judge_intent": "premium_question",
+   "judge_confidence": 0.94,
+   "judge_reasoning": "Asks about changing payment interval for discount, which concerns premium amount.",
+   "expected_intent": "premium_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-e4f69791-1c19-5222-867a-9050d4b55b9e",
+   "timestamp": "2026-11-10T11:25:09.000Z",
+   "turns_raw": [
+    "uh I'd like to raise my coverage amount from fifty thousand to one hundred and fifty thousand euros"
+   ],
+   "turns_clean": [
+    "I'd like to raise my coverage amount from fifty thousand to one hundred and fifty thousand euros."
+   ],
+   "clean_text": "I'd like to raise my coverage amount from fifty thousand to one hundred and fifty thousand euros.",
+   "pii_masked": [],
+   "bot_intent": "change_contract",
+   "bot_score": 0.82,
+   "judge_intent": "change_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller wants to increase the coverage amount, which is a contract modification.",
+   "expected_intent": "change_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-df5e7173-c196-566c-86bd-9fb964dcb4a3",
+   "timestamp": "2026-11-10T13:03:09.000Z",
+   "turns_raw": [
+    "would my legal protection cover me if I get sued by a cyclist"
+   ],
+   "turns_clean": [
+    "Would my legal protection cover me if I get sued by a cyclist?"
+   ],
+   "clean_text": "Would my legal protection cover me if I get sued by a cyclist?",
+   "pii_masked": [],
+   "bot_intent": "coverage_check",
+   "bot_score": 0.85,
+   "judge_intent": "coverage_check",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks whether a potential lawsuit is covered, without opening a claim.",
+   "expected_intent": "coverage_check",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-f0b37679-440a-570d-bf63-3c4ce6d13db0",
+   "timestamp": "2026-11-10T14:52:08.000Z",
+   "turns_raw": [
+    "the direct debit mandate needs to be renewed for my new account"
+   ],
+   "turns_clean": [
+    "The direct debit mandate needs to be renewed for my new account."
+   ],
+   "clean_text": "The direct debit mandate needs to be renewed for my new account.",
+   "pii_masked": [],
+   "bot_intent": "update_bank_details",
+   "bot_score": 0.82,
+   "judge_intent": "update_bank_details",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to renew the direct debit mandate for a new account, i.e., change bank details.",
+   "expected_intent": "update_bank_details",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-80890b9e-22e6-5bd7-9994-1e223347941f",
+   "timestamp": "2026-11-10T16:18:11.000Z",
+   "turns_raw": [
+    "is there a self participation amount in my tariff"
+   ],
+   "turns_clean": [
+    "Is there a self participation amount in my tariff?"
+   ],
+   "clean_text": "Is there a self participation amount in my tariff?",
+   "pii_masked": [],
+   "bot_intent": "deductible_question",
+   "bot_score": 0.8,
+   "judge_intent": "deductible_question",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks about the self‑participation (deductible) in their tariff.",
+   "expected_intent": "deductible_question",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-9387eb8f-f04e-5dc3-a6e8-af54250cfe25",
+   "timestamp": "2026-11-11T08:29:06.000Z",
+   "turns_raw": [
+    "my lawyer told me to call you to open the case he already filed the complaint at the labour court"
+   ],
+   "turns_clean": [
+    "My lawyer told me to call you to open the case he already filed the complaint at the labour court."
+   ],
+   "clean_text": "My lawyer told me to call you to open the case he already filed the complaint at the labour court.",
+   "pii_masked": [],
+   "bot_intent": "lawyer_request",
+   "bot_score": 0.74,
+   "judge_intent": "report_claim",
+   "judge_confidence": 0.94,
+   "judge_reasoning": "Caller is instructed to open a case with the insurer despite a complaint already filed, indicating a new claim initiation.",
+   "expected_intent": "report_claim",
+   "is_mismatch": true,
+   "bot_correct": false,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-091446fd-9f1e-584e-b8e6-8407ebb7b9d3",
+   "timestamp": "2026-11-11T09:50:06.000Z",
+   "turns_raw": [
+    "a neighbour keeps flooding my garden I I would like to register this dispute as a new case my policy number is LP-482913"
+   ],
+   "turns_clean": [
+    "A neighbour keeps flooding my garden I would like to register this dispute as a new case my policy number is <POLICY_NO>."
+   ],
+   "clean_text": "A neighbour keeps flooding my garden I would like to register this dispute as a new case my policy number is <POLICY_NO>.",
+   "pii_masked": [
+    "POLICY_NO"
+   ],
+   "bot_intent": "report_claim",
+   "bot_score": 0.83,
+   "judge_intent": "report_claim",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to register a new dispute as a case, indicating a new claim.",
+   "expected_intent": "report_claim",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-7597896d-58a6-54b4-adc8-f64da9ee871b",
+   "timestamp": "2026-11-11T11:42:08.000Z",
+   "turns_raw": [
+    "could you send me the insurance certificate for my landlord"
+   ],
+   "turns_clean": [
+    "Could you send me the insurance certificate for my landlord?"
+   ],
+   "clean_text": "Could you send me the insurance certificate for my landlord?",
+   "pii_masked": [],
+   "bot_intent": "request_documents",
+   "bot_score": 0.89,
+   "judge_intent": "request_documents",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller asks to receive an insurance certificate.",
+   "expected_intent": "request_documents",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-d0edf68d-24ac-5014-90c7-98711834090a",
+   "timestamp": "2026-11-11T13:18:07.000Z",
+   "turns_raw": [
+    "I moved to a new apartment and need to change my address"
+   ],
+   "turns_clean": [
+    "I moved to a new apartment and need to change my address."
+   ],
+   "clean_text": "I moved to a new apartment and need to change my address.",
+   "pii_masked": [],
+   "bot_intent": "update_personal_data",
+   "bot_score": 0.94,
+   "judge_intent": "update_personal_data",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Caller wants to change address, which is personal data.",
+   "expected_intent": "update_personal_data",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-413c590d-865b-5be5-9e0f-47429eb505b7",
+   "timestamp": "2026-11-11T14:49:06.000Z",
+   "turns_raw": [
+    "I had a car accident last week and I just want to know whether my legal expenses insurance would pay for a lawyer"
+   ],
+   "turns_clean": [
+    "I had a car accident last week and I just want to know whether my legal expenses insurance would pay for a lawyer."
+   ],
+   "clean_text": "I had a car accident last week and I just want to know whether my legal expenses insurance would pay for a lawyer.",
+   "pii_masked": [],
+   "bot_intent": "report_claim",
+   "bot_score": 0.78,
+   "judge_intent": "coverage_check",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "The caller asks if the insurance will cover a lawyer for a recent accident, without opening a claim.",
+   "expected_intent": "coverage_check",
+   "is_mismatch": true,
+   "bot_correct": false,
+   "judge_correct": true
+  },
+  {
+   "session_id": "session-01ea18a0-43d3-5680-8220-354ca7b4b352",
+   "timestamp": "2026-11-11T16:17:09.000Z",
+   "turns_raw": [
+    "I want to add the traffic module to my policy"
+   ],
+   "turns_clean": [
+    "I want to add the traffic module to my policy."
+   ],
+   "clean_text": "I want to add the traffic module to my policy.",
+   "pii_masked": [],
+   "bot_intent": "change_contract",
+   "bot_score": 0.9,
+   "judge_intent": "change_contract",
+   "judge_confidence": 0.96,
+   "judge_reasoning": "Adding a module is a coverage change, not a new claim or cancellation.",
+   "expected_intent": "change_contract",
+   "is_mismatch": false,
+   "bot_correct": true,
+   "judge_correct": true
+  }
+ ]
+}
