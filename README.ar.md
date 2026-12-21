@@ -11,7 +11,7 @@
 > الفكرة مستوحاة من عمل مهني. هذا المستودع إعادة بناء مستقلة على **بيانات خيالية**: لا تُستخدم أي بيانات أو شيفرة أو
 > تعليمات (Prompts) أو أسماء نوايا تخص أي شركة.
 
-**العرض المباشر:** _أضف رابط Streamlit هنا_ · **التقنيات:** Python 3.12 مع [uv](https://docs.astral.sh/uv/)، Streamlit، Altair، pandas، وأي واجهة LLM متوافقة مع OpenAI (الافتراضي: الطبقة المجانية من Groq، النموذج `openai/gpt-oss-120b`)
+**العرض المباشر:** [https://voicebot-judge.streamlit.app/](https://voicebot-judge.streamlit.app/) · **التقنيات:** Python 3.12 مع [uv](https://docs.astral.sh/uv/)، Streamlit، Altair، pandas، وأي واجهة LLM متوافقة مع OpenAI (الافتراضي: الطبقة المجانية من Groq، النموذج `openai/gpt-oss-120b`)
 
 **المحتويات:** [المشكلة](#المشكلة) · [النتيجة](#النتيجة) · [كيف يعمل](#كيف-يعمل) · [مثال خطوة بخطوة](#مثال-خطوة-بخطوة) · [قرارات التصميم](#قرارات-التصميم) · [البيانات](#البيانات-خيالية) · [كتالوج النوايا](#كتالوج-النوايا) · [البدء السريع](#البدء-السريع) · [النشر](#النشر-على-streamlit-community-cloud-مجانا) · [الاختبارات](#الاختبارات) · [الإعدادات](#الإعدادات) · [القيود](#القيود) · [هيكل المشروع](#هيكل-المشروع)
 
@@ -135,7 +135,7 @@ flowchart LR
 ## البدء السريع
 
 ```bash
-git clone https://github.com/<you>/voicebot-intent-judge.git
+git clone https://github.com/Ahmad1993Aj/voicebot-intent-judge.git
 cd voicebot-intent-judge
 uv sync                                  # ينشئ .venv من pyproject.toml و uv.lock
 uv run pytest -q                         # 35 اختبارًا، بلا شبكة وبلا مفتاح
@@ -181,7 +181,7 @@ uv run python -m vbjudge.run --source odata --judge llm
    LLM_API_KEY = "your-key"
    LIVE_DAILY_LIMIT = 40
    LIVE_SESSION_LIMIT = 6
-   REPO_URL = "https://github.com/<you>/voicebot-intent-judge"
+   REPO_URL = "https://github.com/Ahmad1993Aj/voicebot-intent-judge"
    ```
    بدون `LLM_API_KEY` يعمل التطبيق أيضًا؛ يتوقف تبويب التجربة الحيّة فقط.
 

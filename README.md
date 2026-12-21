@@ -10,7 +10,7 @@ with an **LLM judge** and turns the disagreements into an automated **mismatch r
 > The idea comes from professional work. This repository is an independent re-build on **fictional
 > data**: no company data, code, prompts or intent names are used.
 
-**Live demo:** _add your Streamlit link here_ · **Stack:** Python 3.12 managed with [uv](https://docs.astral.sh/uv/), Streamlit, Altair, pandas, any OpenAI-compatible LLM API (default: Groq free tier, `openai/gpt-oss-120b`)
+**Live demo:** [https://voicebot-judge.streamlit.app/](https://voicebot-judge.streamlit.app/) · **Stack:** Python 3.12 managed with [uv](https://docs.astral.sh/uv/), Streamlit, Altair, pandas, any OpenAI-compatible LLM API (default: Groq free tier, `openai/gpt-oss-120b`)
 
 **Contents:** [Problem](#the-problem) · [Result](#result) · [How it works](#how-it-works) · [A mismatch, step by step](#a-mismatch-step-by-step) · [Design decisions](#design-decisions) · [The data](#the-data-fictional) · [Intent catalog](#intent-catalog) · [Quick start](#quick-start) · [Deploy](#deploy-on-streamlit-community-cloud-free) · [Testing](#testing) · [Configuration](#configuration) · [Limitations](#limitations) · [Project layout](#project-layout)
 
@@ -136,7 +136,7 @@ The descriptions double as the judge's rubric.
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/voicebot-intent-judge.git
+git clone https://github.com/Ahmad1993Aj/voicebot-intent-judge.git
 cd voicebot-intent-judge
 uv sync                                  # creates .venv from pyproject.toml + uv.lock
 uv run pytest -q                         # 35 tests, no network or key needed
@@ -183,7 +183,7 @@ Check Cognigy's terms before using a trial account for anything public.
    LLM_API_KEY = "your-key"
    LIVE_DAILY_LIMIT = 40
    LIVE_SESSION_LIMIT = 6
-   REPO_URL = "https://github.com/<you>/voicebot-intent-judge"
+   REPO_URL = "https://github.com/Ahmad1993Aj/voicebot-intent-judge"
    ```
    Without `LLM_API_KEY` the app still works; only the live tab is switched off.
 
